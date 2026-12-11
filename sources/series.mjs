@@ -15,7 +15,7 @@ const ACCESSORY = new RegExp([
   'bed ?sheet', 'wallpaper', 'poster', 'tattoo', 'slippers?', 'shoes?', 'watch'
 ].join('|'), 'i');
 
-const TRACKSET = /track\s*sets?|play\s*sets?|playsets?|stunt (tracks?|set)|track builder|track creator|garage|launchers?|city\b.*\bset|adventure set|rac(e|ing) track|loop|\bramps?\b|ramptop|\bbattle\b.*\bplay|attack|\bshark\b.*\bset|dino/i;
+const TRACKSET = /track\s*sets?|play\s*sets?|playsets?|stunt (tracks?|set)|track builder|track creator|garage|launchers?|city\b.*\bset|adventure set|rac(e|ing) track|loop|\bramps?\b|ramptop|\bbattle\b.*\bplay|attack|\bshark\b.*\bset|\bdino\b(?!\s*206)/i;
 const RC = /remote control|\br\/c\b|\brc\b|radio control/i;
 const LARGE = /1\s*:\s*(18|24|32|43)\b|large scale|\b\d+\s*inch\b/i;
 const BIKE = /motorcycles?|\bbikes?\b|cycle/i;
@@ -25,7 +25,7 @@ const TRUCKS = /onster|monst\s*er|neon smashers?|power smashers?|crushable|crush
 const PREMIUM_STRONG = /\bpremiums?\b|car culture|pop culture|boulevard|team transport|kousoku hauler|retro entertainment|real riders|elite 64|\brlc\b|red line club|for adult collectors|collectors? edition|display sets?|replica from popular movie/i;
 // Licensed and racing lines that are Premium unless they carry a mainline number (Fast & Furious "Race Off 3/5" is mainline).
 const PREMIUM_LINE = /fast\s*(&|and|n)\s*furious|\bf&f\b|forza|gran turismo|race team|mario|luigi|wario|waluigi|yoshi|bowser|\bkart\b|road trip/i;
-const SILVER_NAME = /silver (series|celebration|edition)|vintage club|pantone|neon speeders?/i;
+const SILVER_NAME = /silver (series|celebration|edition)|vintage club|pantone|neon speeders?|ultra hots?/i;
 
 const NUMBERED = /\b\d{1,3}\s*\/\s*(250|125|12|10|8|6|5)\b/;
 const MAINLINE_NAME = /mainline|basic car|\bsingle\b|pack of 1(?![:\d])|1[- ]pack\b/i;
